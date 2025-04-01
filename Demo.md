@@ -1,7 +1,7 @@
 # Watch a Demo
 
 ## My overall observation
-Based on an initial vibe check, the quality improvement observed with MCTS wrapped invocations compared to non-reasoning models ranges from minimal to substantial. The extent of improvement varies considerably with the specific task and the inherent capabilities of each model. You could also use this project with reasoning models. There are definitely rooms for improvement.
+Based on an initial vibe check, the quality improvement observed with MCTS wrapped invocations compared to non-reasoning models ranges from minimal to substantial. The extent of improvement varies considerably with the specific task and the inherent capabilities of each model. You could also use this project with reasoning models. There are definitely rooms for improvement. Try `claude-3.7-sonnet` with this project.
 
 ## Using MCTS with `gpt-4o-search-preview`
 
